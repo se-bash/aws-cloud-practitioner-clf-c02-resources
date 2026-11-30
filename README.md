@@ -47,7 +47,7 @@ I passed the exam only with free resources.
 - https://simuladoclf.s3.amazonaws.com/english.html
 - https://wayground.com/admin/quiz/603ed96e9412b0001cd8cdd5/aws-certified-cloud-practitioner-exam
 - https://www.w3schools.com/aws/aws_quiz.php
-
+- https://github.com/TBS0011/cloud-practitioner-free-practice-questions
 ### Flash Cards
 - https://awsomecards.com/cloud-practitioner.html
 - https://quizlet.com/189201898/aws-certified-cloud-practitioner-flash-cards/
